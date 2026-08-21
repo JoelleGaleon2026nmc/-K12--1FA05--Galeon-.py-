@@ -1,8 +1,7 @@
-
-# Get the values 
+#Define math 
 import math
 
-
+#Get the values 
 x1 = float(input("Enter x1: "))
 y1 = float(input("Enter y1: "))
 x2 = float(input("Enter x2: "))
